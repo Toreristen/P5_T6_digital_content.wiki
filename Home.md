@@ -1,4 +1,4 @@
-Velkommen til Projekt_5_digital_content
+Velkommen til Projekt 5 Digital Content
 
 Logbog
 
