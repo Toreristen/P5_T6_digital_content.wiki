@@ -2,7 +2,7 @@
 
 [12-10-21](https://github.com/Toreristen/P5_T6_digital_content/wiki/12.-Oktober)
 
-[11-10-21](https://github.com/Toreristen/P5_T6_digital_content/wiki/_new)
+[11-10-21](https://github.com/Toreristen/P5_T6_digital_content/wiki/11.-oktober)
 
 [08-10-21](https://github.com/Toreristen/P5_T6_digital_content/wiki/08.-oktober)
 
