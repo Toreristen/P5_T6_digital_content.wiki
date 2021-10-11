@@ -10,4 +10,4 @@
 
 [06-10-21](https://github.com/Toreristen/P5_T6_digital_content/wiki/06-10-21)
 
-[05-10-21](https://github.com/Toreristen/Projekt_5_digital_content/wiki/05_10_21)
+[05-10-21](https://github.com/Toreristen/P5_T6_digital_content/wiki/05.-oktober)
