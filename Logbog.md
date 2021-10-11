@@ -1,6 +1,6 @@
 # Logbog
 
-[12-10-21](https://github.com/Toreristen/P5_T6_digital_content/wiki/_new)
+[12-10-21](https://github.com/Toreristen/P5_T6_digital_content/wiki/12.-Oktober)
 
 [11-10-21](https://github.com/Toreristen/P5_T6_digital_content/wiki/_new)
 
